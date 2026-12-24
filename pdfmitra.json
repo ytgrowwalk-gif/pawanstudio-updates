@@ -1,0 +1,18 @@
+{
+  "appId": "in.pawanstudio.pdfmitra",
+  "appName": "PdfMitra: Offline Photo to PDF & Doc Scanner",
+  "latestVersion": "1.0.0",
+  "versionCode": 1,
+  "minAndroidVersion": "9",
+  "maxAndroidVersion": "16",
+  "forceUpdate": false,
+  "updateTitle": "PdfMitra v1.0.0 Latest Version",
+  "changelog": [
+    "Fast 100% offline Photo to PDF & Doc Scanner",
+    "Freehand touch-drag crop & 7 image formats",
+    "QR Scanner & Decoder for text, links & images",
+    "Supports Android 9 to Android 16"
+  ],
+  "updateUrl": "https://play.google.com/store/apps/details?id=in.pawanstudio.pdfmitra",
+  "lottieAnimationUrl": ""
+}
